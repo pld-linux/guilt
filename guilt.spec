@@ -23,7 +23,7 @@ do Mercurial funkcjonalność obsługi kolejek.
 
 %prep
 %setup -q
-%patch0 -p1
+%patch -P0 -p1
 mkdir Documentation/{html,txt}
 
 %build
