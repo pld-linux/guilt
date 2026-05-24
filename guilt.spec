@@ -2,7 +2,7 @@ Summary:	Guilt (Git quilt) - queue-like functionality for git
 Summary(pl.UTF-8):	Guilt (Git quilt) - funkcjonalność kolejek dla git
 Name:		guilt
 Version:	0.29
-Release:	1
+Release:	2
 License:	GPL v2
 Group:		Applications
 Source0:	http://www.kernel.org/pub/linux/kernel/people/jsipek/guilt/%{name}-%{version}.tar.gz
